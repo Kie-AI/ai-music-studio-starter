@@ -1,0 +1,39 @@
+{
+  "name": "@kie-ai/ai-music-studio-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript & Next.js AI Music Studio starter for Kie.ai: Suno V6 song generation, karaoke LRC timestamped lyrics, vocal stem separation, lossless WAV, and OmniHuman 2.0 virtual vocalist MV.",
+  "keywords": [
+    "ai-music",
+    "suno-api",
+    "music-generation",
+    "karaoke-lyrics",
+    "lrc",
+    "stem-separation",
+    "vocal-remover",
+    "lip-sync",
+    "omnihuman",
+    "kie-ai",
+    "nextjs",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "demo": "node --experimental-strip-types examples/virtual-band-pipeline.ts",
+    "demo:dry-run": "node --experimental-strip-types examples/virtual-band-pipeline.ts --dry-run",
+    "test": "node --experimental-strip-types src/lib/smoke-test.ts"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
