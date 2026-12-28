@@ -19,7 +19,7 @@ const sanitized = inspectAndSanitizeMusicInput(
 assert.equal(sanitized.safe, false, 'Named artist without autoRewriteArtists should flag suggestion');
 assert.ok(sanitized.sanitizedStyle.includes('ska offbeat upstroke guitar'));
 assert.ok(sanitized.sanitizedStyle.includes('operatic high female vocal'));
-assert.ok(sanitized.sanitizedLyrics.includes('ninety-three'));
+assert.ok(sanitized.sanitizedLyrics.includes('93'));
 assert.equal(sanitized.artistSuggestions[0]?.artist, 'depeche mode');
 
 const autoRewritten = inspectAndSanitizeMusicInput(

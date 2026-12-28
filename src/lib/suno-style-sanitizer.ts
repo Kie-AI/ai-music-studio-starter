@@ -23,8 +23,9 @@ const SILENT_STYLE_DISAMBIGUATIONS: Record<string, { to: string; reason: string 
 };
 
 const SILENT_LYRIC_PRODUCER_TAG_FIXES: Record<string, { to: string; reason: string }> = {
-  ninetythree: { to: 'ninety-three', reason: 'Un-hyphenated number collides with producer tag' },
+  ninetythree: { to: '93', reason: 'Spelled-out number collides with producer tag; numeral sings identically' },
   'ocho de la manana': { to: '8 de la mañana', reason: 'Time phrase collides with producer tag' },
+  'club hats': { to: 'club hi-hats', reason: 'Drum phrase collides with producer tag' },
   'let the band play': { to: 'let the music play on', reason: 'Phrase collides with producer tag' },
 };
 

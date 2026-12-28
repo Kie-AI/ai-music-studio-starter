@@ -97,7 +97,7 @@ import { getTimestampedLyricsWithLrc } from './src/lib/kie-music-api.ts';
 const lyrics = await getTimestampedLyricsWithLrc(apiKey, taskId, tracks[0].id);
 
 console.log(lyrics.lrcText);
-// [00:04.10] Sodium lamps along pier ninety-three
+// [00:04.10] Sodium lamps along pier 93
 // [00:18.20] Meet me where the harbor signal glows
 
 if (lyrics.primaryChorus) {
@@ -122,7 +122,7 @@ const inpaintJob = await replaceTrackSection(apiKey, {
   prompt: 'Sing the chorus opening with brighter sustain',
   infillStartS: 18.2,
   infillEndS: 26.5,
-  fullLyrics: '[Verse 1]\nSodium lamps along pier ninety-three\n[Chorus]\nMeet me where the northern beacon glows',
+  fullLyrics: '[Verse 1]\nSodium lamps along pier 93\n[Chorus]\nMeet me where the northern beacon glows',
   sectionLyrics: '[Chorus]\nMeet me where the northern beacon glows',
 });
 ```
